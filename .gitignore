@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+dataset/
+data/
+models/
+*.h5
+*.keras
+.ipynb_checkpoints/
+.vscode/
